@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bakra Eid Mubarak ❤️</title>
+    <style>
+        /* Global & Reset Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background: #0a0a0a;
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow-x: hidden;
+            padding: 20px;
+        }
+
+        /* Beautiful Background Stars Animation */
+        .stars {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background: radial-gradient(ellipse at bottom, #1b2735 0%, #090a0f 100%);
+            overflow: hidden;
+        }
+
+        /* Main Header */
+        header {
+            text-align: center;
+            margin: 40px 0 20px 0;
+            animation: fadeInDown 1.5s ease-out;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            color: #ff3366;
+            text-shadow: 0 0 15px rgba(255, 51, 102, 0.6);
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #00ffcc;
+            text-shadow: 0 0 10px rgba(0, 255, 204, 0.4);
+        }
+
+        /* Container for Wish Blocks */
+        .container {
+            width: 100%;
+            max-width: 600px;
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            margin-bottom: 100px;
+        }
+
+        /* Glassmorphism Wish Card Block */
+        .wish-block {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+            transition: transform 0.4s ease, border 0.4s ease, box-shadow 0.4s ease;
+            animation: fadeInUp 1s ease-out both;
+        }
+
+        .wish-block:hover {
+            transform: translateY(-5px);
+            border: 1px solid rgba(255, 51, 102, 0.5);
+            box-shadow: 0 12px 40px 0 rgba(255, 51, 102, 0.2);
+        }
+
+        /* Responsive Images inside Blocks */
+        .wish-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin-bottom: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            animation: imageFloat 4s ease-in-out infinite;
+        }
+
+        /* Typewriter Text Container */
+        .typewriter-text {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: #e0e0e0;
+            min-height: 80px; /* Prevents layout shifting */
+        }
+
+        /* Blinking Cursor */
+        .cursor {
+            display: inline-block;
+            width: 3px;
+            background-color: #ff3366;
+            animation: blink 0.75s step-end infinite;
+            margin-left: 2px;
+        }
+
+        /* Animated Footer */
+        footer {
+            width: 100%;
+            text-align: center;
+            padding: 20px;
+            margin-top: auto;
+            background: rgba(10, 10, 10, 0.8);
+            backdrop-filter: blur(5px);
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            z-index: 10;
+        }
+
+        footer h2 {
+            font-size: 1.2rem;
+            letter-spacing: 3px;
+            background: linear-gradient(270deg, #ff3366, #00ffcc, #ff3366);
+            background-size: 400% 400%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: gradientShift 6s ease infinite, footerPulse 2s infinite alternate;
+        }
+
+        /* Keyframes Animations */
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes blink {
+            from, to { background-color: transparent }
+            50% { background-color: #ff3366; }
+        }
+
+        @keyframes imageFloat {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-6px); }
+        }
+
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        @keyframes footerPulse {
+            0% { transform: scale(1); filter: drop-shadow(0 0 2px rgba(255,51,102,0.3)); }
+            100% { transform: scale(1.05); filter: drop-shadow(0 0 10px rgba(0,255,204,0.6)); }
+        }
+
+        /* Dynamic delay for block fade-in */
+        .wish-block:nth-child(1) { animation-delay: 0.2s; }
+        .wish-block:nth-child(2) { animation-delay: 0.4s; }
+        .wish-block:nth-child(3) { animation-delay: 0.6s; }
+        .wish-block:nth-child(4) { animation-delay: 0.8s; }
+        .wish-block:nth-child(5) { animation-delay: 1.0s; }
+    </style>
+</head>
+<body>
+
+    <div class="stars"></div>
+
+    <header>
+        <h1>Bakra Eid Mubarak 🌙</h1>
+        <p>Specially For You My Love</p>
+    </header>
+
+    <div class="container">
+        
+        <div class="wish-block">
+            <img src="https://pari.page.gd/sites/PRI-63DC28_pari-975b.jpeg" alt="Eid Moon" class="wish-image">
+            <div class="typewriter-text" data-text="Eid ka chaand dekha toh tumhari yaad aa gayi. Mere liye toh Eid ka asli chaand tum hi ho. Eid Mubarak, my love! ❤️"></div>
+        </div>
+
+        <div class="wish-block">
+            <img src="https://pari.page.gd/sites/PRI-63DC28_pari-770c.jpeg" alt="Together" class="wish-image">
+            <div class="typewriter-text" data-text="Allah se bas ek hi dua hai ke har Eid hum aise hi sath manayein aur tum hamesha mere sath muskuraati raho. Eid Mubarak, jaan! Eid bohot bohot mubarak ho."></div>
+        </div>
+
+        <div class="wish-block">
+            <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?w=500&auto=format&fit=crop&q=60" alt="Stars" class="wish-image">
+            <div class="typewriter-text" data-text="Is Eid par meri bas yahi khwahish hai ke tumhari zindagi khushiyon se bhar jaye aur hamara rishta aur bhi mazboot ho jaye. Eid Mubarak to the prettiest girl! 🌙✨"></div>
+        </div>
+
+        <div class="wish-block">
+            <img src="https://pari.page.gd/sites/PRI-63DC28_pari-a3e7.jpeg" alt="Beautiful Life" class="wish-image">
+            <div class="typewriter-text" data-text="Tumhare sath har din Eid jaisa hota hai, aur tumhare bina Eid bhi aam lagti hai. Meri zindagi ko itna khoobsurat banane ke liye thank you. Eid Mubarak, meri jaan! 🥰"></div>
+        </div>
+
+        <div class="wish-block">
+            <img src="https://pari.page.gd/sites/PRI-63DC28_pari-da04.jpeg" alt="Lifeline" class="wish-image">
+            <div class="typewriter-text" data-text="Khuda kare ke tumhari har dua qubool ho, har gham tumse door rahe, aur is Eid par tumhari har khwahish poori ho jaye. Eid Mubarak, lifeline!"></div>
+        </div>
+
+    </div>
+
+    <footer>
+        <h2>MADE BY : PARI.....</h2>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const elements = document.querySelectorAll('.typewriter-text');
+            
+            // Function to type text element by element smoothly
+            const typeEffect = (element, speed = 50) => {
+                const text = element.getAttribute('data-text');
+                element.innerHTML = '<span class="content"></span><span class="cursor"></span>';
+                const contentSpan = element.querySelector('.content');
+                
+                let i = 0;
+                return new Promise((resolve) => {
+                    function type() {
+                        if (i < text.length) {
+                            contentSpan.innerHTML += text.charAt(i);
+                            i++;
+                            setTimeout(type, speed);
+                        } else {
+                            resolve();
+                        }
+                    }
+                    type();
+                });
+            };
+
+            // Sequential execution helper
+            async function startTypingSequentially() {
+                for (let entry of elements) {
+                    await typeEffect(entry, 45);
+                    // Remove cursor from finished blocks except maybe the last one if preferred
+                    const cursor = entry.querySelector('.cursor');
+                    if(cursor) cursor.style.display = 'none';
+                }
+            }
+
+            // Start the typewriter chain execution
+            startTypingSequentially();
+        });
+    </script>
+</body>
+</html>
